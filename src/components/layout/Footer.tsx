@@ -47,7 +47,7 @@ export default function Footer() {
                 />
               </Link>
               <p className="text-sm leading-relaxed text-cream/60 mb-6 max-w-xs">
-                Oman&apos;s trusted supplier of agricultural and gardening products, serving government, private, and commercial clients since 2011.
+                Oman&apos;s trusted supplier of agricultural and gardening products, serving government, private, and commercial clients since 2001.
               </p>
               <div className="flex flex-col gap-2.5 text-sm">
                 <a href={`tel:${SITE_CONFIG.phone}`} className="flex items-center gap-2.5 text-cream/60 hover:text-gold transition-colors">

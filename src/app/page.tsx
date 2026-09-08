@@ -13,7 +13,7 @@ import CTASection from '@/components/ui/CTASection'
 
 export const metadata: Metadata = {
   title: 'Ibn Bashir Trading – Buy Gardening Tools, Seeds, Fertilizers & Pesticides in Muscat Oman',
-  description: 'Buy agricultural tools, seeds, fertilizers, pesticides & irrigation systems in Muscat Oman. Professional garden maintenance for villas, parks & farms. Ibn Bashir Trading – Oman\'s trusted agriculture supplier since 2011. Call +968 9942 0951.',
+  description: 'Buy agricultural tools, seeds, fertilizers, pesticides & irrigation systems in Muscat Oman. Professional garden maintenance for villas, parks & farms. Ibn Bashir Trading – Oman\'s trusted agriculture supplier since 2001. Call +968 9942 0951.',
   keywords: [
     'buy gardening tools Muscat', 'buy seeds Muscat Oman', 'buy fertilizers Oman', 'buy pesticides Muscat',
     'garden maintenance Muscat', 'park maintenance Oman', 'lawn mowing Muscat', 'grass trimming Oman',
@@ -26,14 +26,14 @@ export const metadata: Metadata = {
 }
 
 const STATS = [
-  { value: '13+', label: 'Years of Experience' },
+  { value: '25+', label: 'Years of Experience' },
   { value: '500+', label: 'Projects Completed' },
   { value: '9+', label: 'Product Categories' },
   { value: '100%', label: 'Client Satisfaction' },
 ]
 
 const FEATURES = [
-  { icon: ShieldCheck, title: 'Trusted Since 2011', desc: 'Over a decade of reliable service to Oman\'s government, private, and commercial sectors.' },
+  { icon: ShieldCheck, title: 'Trusted Since 2001', desc: 'Over two decades of reliable service to Oman\'s government, private, and commercial sectors.' },
   { icon: Package, title: 'Comprehensive Range', desc: 'From seeds and fertilizers to heavy agricultural equipment, all in one place.' },
   { icon: Store, title: 'Physical Showroom', desc: 'Visit our showroom in Muscat to see products firsthand before purchasing.' },
   { icon: Building2, title: 'Government Approved', desc: 'Experienced working with government entities, municipalities, and large-scale projects.' },
@@ -96,7 +96,7 @@ export default function HomePage() {
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-cream leading-tight mb-6">
               Trusted Agriculture &{' '}
               <span className="text-gold">Gardening Solutions</span>{' '}
-              in Oman Since 2011
+              in Oman Since 2001
             </h1>
             <p className="text-cream/75 font-body text-lg leading-relaxed mb-10 max-w-xl">
               Supplying quality gardening tools, pesticides, seeds, fertilizers, irrigation materials, and professional maintenance services for government, private, and commercial clients.
@@ -142,7 +142,7 @@ export default function HomePage() {
                 Oman&apos;s Reliable Agriculture & Gardening Partner
               </h2>
               <p className="text-charcoal/65 font-body text-base leading-relaxed mb-4">
-                Since 2011, Ibn Bashir Trading has been supplying quality agricultural and gardening products to clients across the Sultanate of Oman. We operate from our Muscat showroom and serve a wide range of clients including government entities, private gardens, farms, villas, and commercial outdoor spaces.
+                Since 2001, Ibn Bashir Trading has been supplying quality agricultural and gardening products to clients across the Sultanate of Oman. We operate from our Muscat showroom and serve a wide range of clients including government entities, private gardens, farms, villas, and commercial outdoor spaces.
               </p>
               <p className="text-charcoal/65 font-body text-base leading-relaxed mb-8">
                 Our product range covers everything from seeds, fertilizers, and pesticides to irrigation systems, gardening tools, and agricultural equipment — all available through our showroom and direct supply services.

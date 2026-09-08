@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     default: 'Ibn Bashir Trading – Agricultural Tools, Pesticides, Seeds & Garden Supplies in Muscat Oman',
     template: '%s | Ibn Bashir Trading – Muscat Oman',
   },
-  description: 'Ibn Bashir Trading is Muscat\'s #1 supplier of agricultural tools, pesticides, seeds, fertilizers, irrigation systems & garden maintenance since 2011. Buy gardening tools, seeds & fertilizers in Oman. Visit our showroom in Al Ghubrah, Bawshar. Call +968 9942 0951.',
+  description: 'Ibn Bashir Trading is Muscat\'s #1 supplier of agricultural tools, pesticides, seeds, fertilizers, irrigation systems & garden maintenance since 2001. Buy gardening tools, seeds & fertilizers in Oman. Visit our showroom in Al Ghubrah, Bawshar. Call +968 9942 0951.',
   keywords: [
     // Core product keywords
     'agricultural tools Muscat', 'agricultural tools Oman', 'gardening tools Muscat', 'gardening tools Oman',
@@ -45,13 +45,13 @@ export const metadata: Metadata = {
     type: 'website',
     url: 'https://www.ibnbashir.com',
     title: 'Ibn Bashir Trading – #1 Agricultural Tools, Seeds & Garden Supplies in Muscat Oman',
-    description: 'Buy agricultural tools, pesticides, seeds, fertilizers & irrigation systems in Muscat Oman. Professional garden maintenance for villas, parks & farms. Serving Oman since 2011. Call +968 9942 0951.',
+    description: 'Buy agricultural tools, pesticides, seeds, fertilizers & irrigation systems in Muscat Oman. Professional garden maintenance for villas, parks & farms. Serving Oman since 2001. Call +968 9942 0951.',
     images: [{ url: '/logo.png', width: 1200, height: 630, alt: 'Ibn Bashir Trading – Agricultural & Garden Supplies Muscat Oman' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Ibn Bashir Trading – Garden & Agriculture Supplies Muscat Oman',
-    description: 'Buy pesticides, seeds, fertilizers, irrigation tools & garden equipment in Muscat Oman. Garden maintenance for villas & parks. Since 2011. +968 9942 0951.',
+    description: 'Buy pesticides, seeds, fertilizers, irrigation tools & garden equipment in Muscat Oman. Garden maintenance for villas & parks. Since 2001. +968 9942 0951.',
     images: ['/logo.png'],
   },
   robots: {

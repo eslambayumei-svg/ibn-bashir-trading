@@ -6,7 +6,7 @@ import CTASection from '@/components/ui/CTASection'
 
 export const metadata: Metadata = {
   title: 'Projects & Clients – Government, Private & Commercial Clients in Oman | Ibn Bashir Trading',
-  description: 'Ibn Bashir Trading has served government entities, private gardens, villas, farms, and commercial outdoor spaces across Oman since 2011. Trusted by diverse clients for agriculture and gardening supply.',
+  description: 'Ibn Bashir Trading has served government entities, private gardens, villas, farms, and commercial outdoor spaces across Oman since 2001. Trusted by diverse clients for agriculture and gardening supply.',
   keywords: ['agriculture supplier government Oman', 'landscaping projects Oman', 'garden maintenance clients Oman', 'commercial outdoor Oman'],
 }
 
@@ -57,7 +57,7 @@ const PROJECT_HIGHLIGHTS = [
 ]
 
 const WHY_TRUST = [
-  'Over 13 years of proven experience in Oman',
+  'Over 25 years of proven experience in Oman',
   'Serving government, private, and commercial sectors',
   'Reliable delivery and consistent product availability',
   'Competitive pricing with bulk order discounts',
@@ -84,7 +84,7 @@ export default function ProjectsPage() {
             Projects & Clients
           </h1>
           <p className="text-cream/70 font-body text-lg max-w-2xl mx-auto leading-relaxed">
-            Since 2011, Ibn Bashir Trading has proudly served a wide range of clients across Oman — from government entities to private garden owners — delivering quality products and reliable service every time.
+            Since 2001, Ibn Bashir Trading has proudly served a wide range of clients across Oman — from government entities to private garden owners — delivering quality products and reliable service every time.
           </p>
         </div>
       </section>

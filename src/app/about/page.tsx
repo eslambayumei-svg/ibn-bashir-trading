@@ -4,11 +4,11 @@ import SectionHeading from '@/components/ui/SectionHeading'
 import CTASection from '@/components/ui/CTASection'
 
 export const metadata: Metadata = {
-  title: 'About Ibn Bashir Trading – Muscat\'s Trusted Agriculture & Garden Supplier Since 2011 | Oman',
-  description: 'Ibn Bashir Trading has been Muscat\'s trusted supplier of agricultural tools, seeds, fertilizers, pesticides & garden maintenance since 2011. Showroom in Al Ghubrah, Bawshar, Muscat Oman. Serving villas, parks, farms & government clients.',
+  title: 'About Ibn Bashir Trading – Muscat\'s Trusted Agriculture & Garden Supplier Since 2001 | Oman',
+  description: 'Ibn Bashir Trading has been Muscat\'s trusted supplier of agricultural tools, seeds, fertilizers, pesticides & garden maintenance since 2001. Showroom in Al Ghubrah, Bawshar, Muscat Oman. Serving villas, parks, farms & government clients.',
   keywords: [
     'Ibn Bashir Trading Muscat', 'Ibn Bashir Trading Oman', 'agriculture company Muscat Oman',
-    'garden supplier Muscat since 2011', 'agricultural tools supplier Oman',
+    'garden supplier Muscat since 2001', 'agricultural tools supplier Oman',
     'Ghubrah agriculture shop', 'Bawshar garden store', 'trusted agriculture supplier Oman',
     'best garden supplier Muscat', 'garden maintenance company Muscat',
     'ابن بشير للتجارة مسقط', 'شركة زراعية مسقط عمان',
@@ -24,11 +24,11 @@ const VALUES = [
 ]
 
 const TIMELINE = [
-  { year: '2011', title: 'Founded in Oman', desc: 'Ibn Bashir Trading was established in the Sultanate of Oman, beginning with a focus on gardening tools and agriculture supplies.' },
-  { year: '2013', title: 'Showroom Opened', desc: 'We opened our Muscat showroom, giving customers a physical space to explore our full product range.' },
-  { year: '2016', title: 'Government Projects', desc: 'We began supplying products and services to government entities, municipalities, and large-scale outdoor projects.' },
-  { year: '2020', title: 'Expanded Product Range', desc: 'Expanded to include irrigation materials, agricultural equipment, and a wider selection of fertilizers and pesticides.' },
-  { year: '2024', title: 'Serving All Oman', desc: 'Today we serve hundreds of satisfied clients across Oman, from private villas to commercial landscaping projects.' },
+  { year: '2001', title: 'Founded in Oman', desc: 'Ibn Bashir Trading was established in the Sultanate of Oman, beginning with a focus on gardening tools and agriculture supplies.' },
+  { year: '2005', title: 'Showroom Opened', desc: 'We opened our Muscat showroom, giving customers a physical space to explore our full product range.' },
+  { year: '2011', title: 'Government Projects', desc: 'We began supplying products and services to government entities, municipalities, and large-scale outdoor projects.' },
+  { year: '2018', title: 'Expanded Product Range', desc: 'Expanded to include irrigation materials, agricultural equipment, and a wider selection of fertilizers and pesticides.' },
+  { year: '2026', title: 'Serving All Oman', desc: 'Today we serve hundreds of satisfied clients across Oman, from private villas to commercial landscaping projects.' },
 ]
 
 export default function AboutPage() {
@@ -48,7 +48,7 @@ export default function AboutPage() {
             About Ibn Bashir Trading
           </h1>
           <p className="text-cream/70 font-body text-lg max-w-2xl mx-auto leading-relaxed">
-            A trusted Omani company serving the agriculture and gardening sector with quality products and professional services since 2011.
+            A trusted Omani company serving the agriculture and gardening sector with quality products and professional services since 2001.
           </p>
         </div>
       </section>
@@ -60,11 +60,11 @@ export default function AboutPage() {
             <div>
               <span className="tag mb-3 block">Our Journey</span>
               <h2 className="font-display text-3xl md:text-4xl font-bold text-forest-dark leading-tight mb-5">
-                Over 13 Years of Trusted Service in Oman
+                Over 25 Years of Trusted Service in Oman
               </h2>
               <div className="flex flex-col gap-4 text-charcoal/65 font-body text-base leading-relaxed">
                 <p>
-                  Founded in 2011, Ibn Bashir Trading was established with a clear mission: to provide the Sultanate of Oman with a reliable, one-stop source for quality agricultural and gardening products. From our early days as a small local supplier, we have grown into one of Oman&apos;s trusted names in the sector.
+                  Founded in 2001, Ibn Bashir Trading was established with a clear mission: to provide the Sultanate of Oman with a reliable, one-stop source for quality agricultural and gardening products. From our early days as a small local supplier, we have grown into one of Oman&apos;s trusted names in the sector.
                 </p>
                 <p>
                   Operating from our Muscat showroom, we serve a diverse client base that includes government entities, municipalities, private garden owners, farm operators, villa residents, landscaping contractors, and commercial outdoor space managers.
