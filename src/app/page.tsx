@@ -51,6 +51,7 @@ const HOME_PRODUCTS = [
   { title: 'Seeds', desc: 'Certified seeds for flowers, vegetables, grass, and ornamental plants.', image: '/images/products/seeds-home.jpg', imagePosition: 'center top', color: 'bg-olive/10' },
   { title: 'Fertilizers', desc: 'Organic and chemical fertilizers to enrich soil and boost plant growth.', image: '/images/products/fertilizers-home.jpg', imagePosition: 'center 15%', color: 'bg-gold/10' },
   { title: 'Pesticides', desc: 'Effective pest and weed control products for all types of landscapes.', image: '/images/products/pesticides.jpg (2).jpeg', color: 'bg-forest/10' },
+  { title: 'Spraying Equipment', desc: 'Hand-pump pressure sprayers for pesticides, fertilizers, and everyday garden watering.', image: '/images/products/pressure-sprayers-home.jpg', color: 'bg-leaf/10' },
   { title: 'Irrigation Tools', desc: 'Hoses, pipes, pumps, drip systems, and all irrigation essentials.', image: '/images/products/irrigation-tools-home.jpg', color: 'bg-leaf/10' },
   { title: 'Agricultural Equipment', desc: 'Machinery and power tools for large-scale agricultural operations.', image: '/images/products/agricultural-equipment.jpg.jpeg', color: 'bg-olive/10' },
 ]
