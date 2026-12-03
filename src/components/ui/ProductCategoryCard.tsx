@@ -8,6 +8,7 @@ interface ProductCategoryCardProps {
   image?: string
   imagePlaceholder?: string
   imageColor?: string
+  imagePosition?: string
   items?: string[]
 }
 
@@ -17,6 +18,7 @@ export default function ProductCategoryCard({
   image,
   imagePlaceholder,
   imageColor = 'bg-forest/10',
+  imagePosition,
   items = [],
 }: ProductCategoryCardProps) {
   const whatsappMsg = `Hello Ibn Bashir Trading, I would like to request a quote for: ${title}`
@@ -31,6 +33,7 @@ export default function ProductCategoryCard({
             alt={title}
             fill
             className="object-cover"
+            style={imagePosition ? { objectPosition: imagePosition } : undefined}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />
         ) : (

@@ -49,7 +49,7 @@ const HOME_SERVICES = [
 const HOME_PRODUCTS = [
   { title: 'Gardening Tools', desc: 'Professional-grade hand tools and equipment for every gardening task.', image: '/images/products/gardening-tools.jpg.jpeg', color: 'bg-leaf/10' },
   { title: 'Seeds', desc: 'Certified seeds for flowers, vegetables, grass, and ornamental plants.', image: '/images/products/seeds.jpg.jpeg', color: 'bg-olive/10' },
-  { title: 'Fertilizers', desc: 'Organic and chemical fertilizers to enrich soil and boost plant growth.', image: '/images/products/fertilizers.jpg.jpeg', color: 'bg-gold/10' },
+  { title: 'Fertilizers', desc: 'Organic and chemical fertilizers to enrich soil and boost plant growth.', image: '/images/products/fertilizers-home.jpg', imagePosition: 'center 15%', color: 'bg-gold/10' },
   { title: 'Pesticides', desc: 'Effective pest and weed control products for all types of landscapes.', image: '/images/products/pesticides.jpg (2).jpeg', color: 'bg-forest/10' },
   { title: 'Irrigation Tools', desc: 'Hoses, pipes, pumps, drip systems, and all irrigation essentials.', image: '/images/products/irrigation-tools.jpg.jpeg', color: 'bg-leaf/10' },
   { title: 'Agricultural Equipment', desc: 'Machinery and power tools for large-scale agricultural operations.', image: '/images/products/agricultural-equipment.jpg.jpeg', color: 'bg-olive/10' },
@@ -214,6 +214,7 @@ export default function HomePage() {
                 title={p.title}
                 description={p.desc}
                 image={p.image}
+                imagePosition={'imagePosition' in p ? p.imagePosition : undefined}
                 imageColor={p.color}
               />
             ))}
